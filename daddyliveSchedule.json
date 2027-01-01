@@ -1,3313 +1,4 @@
 {
-    "Thursday 31st Dec 2026 - Schedule Time UK GMT": {
-        "PPV Events": [
-            {
-                "time": "17:30",
-                "event": "\ud83c\udfc1 Tulsa Shootout",
-                "channels": [
-                    {
-                        "channel_name": "Floracing PPV",
-                        "channel_id": "201"
-                    }
-                ]
-            }
-        ],
-        "Upcoming Events": [
-            {
-                "time": "08:30",
-                "event": "\ud83c\udfbe\ud83c\udde6\ud83c\uddfa Brisbane International | Brisbane, Australia | 3\u201310 January 2027",
-                "channels": [
-                    {
-                        "channel_name": "Tennis Channel",
-                        "channel_id": "40"
-                    }
-                ]
-            },
-            {
-                "time": "13:00",
-                "event": "\ud83c\udfbe\ud83c\uddf3\ud83c\uddff ASB Classic | Auckland, New Zealand | 4\u201316 January 2027",
-                "channels": [
-                    {
-                        "channel_name": "Tennis Channel",
-                        "channel_id": "40"
-                    }
-                ]
-            },
-            {
-                "time": "13:30",
-                "event": "\ud83c\udfce\ufe0f\ud83c\uddf2\ud83c\uddfd Formula E \u2013 Mexico City ePrix Round 3 | Mexico City, Mexico | 16 January 2027",
-                "channels": [
-                    {
-                        "channel_name": "SuperSport Motorsport",
-                        "channel_id": "424"
-                    }
-                ]
-            },
-            {
-                "time": "14:00",
-                "event": "\u26f8\ufe0f\ud83c\udde8\ud83c\udded ISU European Figure Skating Championships | Lausanne, Switzerland | 27\u201331 January 2027",
-                "channels": [
-                    {
-                        "channel_name": "EuroSport 1 UK",
-                        "channel_id": "41"
-                    }
-                ]
-            },
-            {
-                "time": "15:00",
-                "event": "\ud83c\udfc1\ud83c\uddf5\ud83c\uddf9 Dakar Rally 2027 | Portugal & Morocco | 9\u201323 January 2027",
-                "channels": [
-                    {
-                        "channel_name": "Rally TV",
-                        "channel_id": "607"
-                    }
-                ]
-            },
-            {
-                "time": "15:45",
-                "event": "\ud83c\udfc7\ud83c\uddfa\ud83c\uddf8 Pegasus World Cup | Florida, USA | 30 January 2027",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Confirmed",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "16:00",
-                "event": "\u26f8\ufe0f\ud83c\udde9\ud83c\uddea ISU Short Track European Championships | Dresden, Germany | 15\u201317 January 2027",
-                "channels": [
-                    {
-                        "channel_name": "EuroSport 1 UK",
-                        "channel_id": "41"
-                    }
-                ]
-            },
-            {
-                "time": "16:00",
-                "event": "\ud83e\udd4a\ud83c\udde9\ud83c\uddea OKTAGON 101 : Dalaslan vs Kinehan | Hanns-Martin-Schleyer-Halle, Stuttgart, Germany | 16 January 2027",
-                "channels": [
-                    {
-                        "channel_name": "OKTAGON PPV",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "16:30",
-                "event": "\ud83e\udd3e\ud83c\udde9\ud83c\uddea IHF Men's World Championship | Germany | 13\u201331 January 2027",
-                "channels": [
-                    {
-                        "channel_name": "EuroSport 1 UK",
-                        "channel_id": "41"
-                    }
-                ]
-            },
-            {
-                "time": "17:00",
-                "event": "\u26f8\ufe0f\ud83c\uddf3\ud83c\uddf1 ISU European Speed Skating Championships | Heerenveen, Netherlands | 8\u201310 January 2027",
-                "channels": [
-                    {
-                        "channel_name": "EuroSport 1 UK",
-                        "channel_id": "41"
-                    }
-                ]
-            },
-            {
-                "time": "17:15",
-                "event": "\u26f5\ud83c\udde7\ud83c\uddf7 World Sailing Championships | Fortaleza, Brazil | 15\u201323 January 2027",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Confirmed",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "17:45",
-                "event": "\u26bd UEFA Champions League \u2013 League Phase Matchday 7 | Europe | 19\u201320 January 2027",
-                "channels": [
-                    {
-                        "channel_name": "TNT Sport 1",
-                        "channel_id": "31"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\u26f5\ud83c\udf0d The Ocean Race | Alicante, Spain \u2013 Amaala, Saudi Arabia | 17 January \u2013 Summer 2027",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Confirmed",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\u26bd UEFA Champions League \u2013 League Phase Matchday 8 | Europe | 28 January 2027",
-                "channels": [
-                    {
-                        "channel_name": "TNT Sport 1",
-                        "channel_id": "31"
-                    }
-                ]
-            },
-            {
-                "time": "23:00",
-                "event": "\ud83c\udfbe\ud83c\udde6\ud83c\uddfa Adelaide International | Adelaide, Australia | 11\u201316 January 2027",
-                "channels": [
-                    {
-                        "channel_name": "Tennis Channel",
-                        "channel_id": "40"
-                    }
-                ]
-            },
-            {
-                "time": "00:15",
-                "event": "\ud83c\udfc2Daily Sessions \ud83c\uddfa\ud83c\uddf8 X Games Aspen | Aspen, USA | 30 January \u2013 1 February 2027",
-                "channels": [
-                    {
-                        "channel_name": "ESPN USA",
-                        "channel_id": "44"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfbe\ud83c\udded\ud83c\uddf0 Hong Kong Tennis Open | Hong Kong | 4\u201310 January 2027",
-                "channels": [
-                    {
-                        "channel_name": "Tennis Channel",
-                        "channel_id": "40"
-                    }
-                ]
-            },
-            {
-                "time": "02:00",
-                "event": "\ud83c\udfbe\ud83c\udde6\ud83c\uddfa United Cup | Perth & Sydney, Australia | 1\u201310 January 2027",
-                "channels": [
-                    {
-                        "channel_name": "Tennis Channel",
-                        "channel_id": "40"
-                    }
-                ]
-            },
-            {
-                "time": "03:30",
-                "event": "\ud83d\udcfa\ud83c\uddfa\ud83c\uddf8 Saturday Night Live (SNL USA)",
-                "channels": [
-                    {
-                        "channel_name": "Sky One USA",
-                        "channel_id": "708"
-                    },
-                    {
-                        "channel_name": "NBC USA",
-                        "channel_id": "53"
-                    },
-                    {
-                        "channel_name": "NBCNY USA",
-                        "channel_id": "769"
-                    }
-                ]
-            }
-        ],
-        "TV Shows \ud83d\udcfa": [
-            {
-                "time": "20:30",
-                "event": "\ud83c\udf86 New Year's Eve Party at the SNFCC \u2013 2026 \ud83c\uddec\ud83c\uddf7",
-                "channels": [
-                    {
-                        "channel_name": "ERT 2 Greece",
-                        "channel_id": "774"
-                    }
-                ]
-            },
-            {
-                "time": "22:00",
-                "event": "\ud83c\udf86 CNN New Year's Eve Live Around the World \u2022 Live \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "CNN USA",
-                        "channel_id": "345"
-                    }
-                ]
-            },
-            {
-                "time": "00:00",
-                "event": "\ud83d\udcfa Jeopardy! S43, E79 \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "ABC NY USA",
-                        "channel_id": "766"
-                    }
-                ]
-            },
-            {
-                "time": "00:00",
-                "event": "\ud83c\udf86 \u00a1Feliz 2027! \u2022 Live \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Univision USA",
-                        "channel_id": "132"
-                    }
-                ]
-            },
-            {
-                "time": "00:00",
-                "event": "\ud83c\udf86 Al rojo vivo, edici\u00f3n especial: Adi\u00f3s 2026 \u2022 Live \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Telemundo USA",
-                        "channel_id": "131"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udf86 New Year's Eve Live: Nashville's Big Bash \u2022 Part 1 \u2022 Live \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "CBSNY USA",
-                        "channel_id": "767"
-                    },
-                    {
-                        "channel_name": "CBS USA",
-                        "channel_id": "52"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udf86 NBC 100: The Countdown \u2022 New \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "NBCNY USA",
-                        "channel_id": "769"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udf86 Dick Clark's Primetime New Year's Rockin' Eve With Ryan Seacrest 2027 \u2022 Part 1 \u2022 Live \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "ABC NY USA",
-                        "channel_id": "766"
-                    },
-                    {
-                        "channel_name": "ABC USA",
-                        "channel_id": "51"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfa4 Barbra Streisand: Timeless: Live in Concert \u2022 New \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "PBS USA",
-                        "channel_id": "210"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udf86 Bienvenido 2027 \u2022 Live \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Telemundo USA",
-                        "channel_id": "131"
-                    },
-                    {
-                        "channel_name": "NBC Universo USA",
-                        "channel_id": "845"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udf86 CNN New Year's Eve Live with Anderson Cooper and Andy Cohen \u2022 Live \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "CNN USA",
-                        "channel_id": "345"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfd7\ufe0f Megastructures: Behind the Build S1, E5 \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "National Geographic (NGC)",
-                        "channel_id": "328"
-                    }
-                ]
-            },
-            {
-                "time": "03:30",
-                "event": "\ud83c\udf86 New Year's Eve Live: Nashville's Big Bash \u2022 Part 2 \u2022 Live \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "CBSNY USA",
-                        "channel_id": "767"
-                    },
-                    {
-                        "channel_name": "CBS USA",
-                        "channel_id": "52"
-                    }
-                ]
-            },
-            {
-                "time": "03:30",
-                "event": "\ud83c\udf86 Dick Clark's Primetime New Year's Rockin' Eve With Ryan Seacrest 2027 \u2022 Part 2 \u2022 Live \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "ABC NY USA",
-                        "channel_id": "766"
-                    },
-                    {
-                        "channel_name": "ABC USA",
-                        "channel_id": "51"
-                    }
-                ]
-            },
-            {
-                "time": "03:30",
-                "event": "\ud83c\udf86 A Toast to 2026! \u2022 New \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "NBCNY USA",
-                        "channel_id": "769"
-                    }
-                ]
-            },
-            {
-                "time": "04:00",
-                "event": "\ud83c\udf86 Coast to Coast Countdown 2027 \u2022 Live \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "NewsNation USA",
-                        "channel_id": "292"
-                    }
-                ]
-            }
-        ],
-        "All Soccer Events \u26bd": [
-            {
-                "time": "05:15",
-                "event": "\u26bd Australia - A-League Women : Central Coast Mariners \ud83c\udde6\ud83c\uddfa vs Melbourne City \ud83c\udde6\ud83c\uddfa",
-                "channels": [
-                    {
-                        "channel_name": "TNT Sports 1 UK",
-                        "channel_id": "31"
-                    }
-                ]
-            },
-            {
-                "time": "08:00",
-                "event": "\u26bd Australia - A-League : Central Coast Mariners \ud83c\udde6\ud83c\uddfa vs Melbourne City \ud83c\udde6\ud83c\uddfa",
-                "channels": [
-                    {
-                        "channel_name": "TNT Sports 1 UK",
-                        "channel_id": "31"
-                    },
-                    {
-                        "channel_name": "Sky Sport 2 NZ",
-                        "channel_id": "589"
-                    },
-                    {
-                        "channel_name": "Sportdigital FUSSBALL",
-                        "channel_id": "571"
-                    }
-                ]
-            },
-            {
-                "time": "10:00",
-                "event": "\u26bd Club Friendly : Slavia Prague 45+ \ud83c\udde8\ud83c\uddff vs Sparta Prague 45+ \ud83c\udde8\ud83c\uddff",
-                "channels": [
-                    {
-                        "channel_name": "\u010cT Sport CZ",
-                        "channel_id": "1033"
-                    }
-                ]
-            },
-            {
-                "time": "11:00",
-                "event": "\u26bd Portugal - Liga Portugal 2 : Felgueiras 1932 \ud83c\uddf5\ud83c\uddf9 vs Estrela \ud83c\uddf5\ud83c\uddf9",
-                "channels": [
-                    {
-                        "channel_name": "Canal 11 Portugal",
-                        "channel_id": "540"
-                    }
-                ]
-            },
-            {
-                "time": "12:00",
-                "event": "\u26bd Jordan League : Doqarah \ud83c\uddef\ud83c\uddf4 vs Al Ramtha \ud83c\uddef\ud83c\uddf4",
-                "channels": [
-                    {
-                        "channel_name": "Jordan TV Sport",
-                        "channel_id": "3"
-                    }
-                ]
-            },
-            {
-                "time": "12:45",
-                "event": "\u26bd Football Omani League : Sur \ud83c\uddf4\ud83c\uddf2 vs Dhufar \ud83c\uddf4\ud83c\uddf2",
-                "channels": [
-                    {
-                        "channel_name": "Oman TV Sport",
-                        "channel_id": "13"
-                    }
-                ]
-            },
-            {
-                "time": "13:10",
-                "event": "\u26bd Saudi Pro League : Al Ittifaq \ud83c\uddf8\ud83c\udde6 vs Al-Fayha \ud83c\uddf8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Thmanyah",
-                        "channel_id": "1"
-                    }
-                ]
-            },
-            {
-                "time": "15:10",
-                "event": "\u26bd Saudi Pro League : Al Kholood \ud83c\uddf8\ud83c\udde6 vs Al Hazm \ud83c\uddf8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Thmanyah",
-                        "channel_id": "2"
-                    }
-                ]
-            },
-            {
-                "time": "15:20",
-                "event": "\u26bd Football Omani League : Sohar \ud83c\uddf4\ud83c\uddf2 vs Saham \ud83c\uddf4\ud83c\uddf2",
-                "channels": [
-                    {
-                        "channel_name": "Oman TV Sport",
-                        "channel_id": "13"
-                    }
-                ]
-            },
-            {
-                "time": "17:00",
-                "event": "\u26bd Saudi Pro League : Al Ittihad \ud83c\uddf8\ud83c\udde6 vs Al Taawon \ud83c\uddf8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Thmanyah",
-                        "channel_id": "3"
-                    },
-                    {
-                        "channel_name": "Fox Soccer Plus",
-                        "channel_id": "756"
-                    },
-                    {
-                        "channel_name": "DAZN1 DE",
-                        "channel_id": "426"
-                    },
-                    {
-                        "channel_name": "Movistar Liga de Campeones",
-                        "channel_id": "435"
-                    },
-                    {
-                        "channel_name": "Vamos Spain",
-                        "channel_id": "521"
-                    },
-                    {
-                        "channel_name": "Sport TV1 Portugal",
-                        "channel_id": "49"
-                    },
-                    {
-                        "channel_name": "FOX Deportes",
-                        "channel_id": "643"
-                    },
-                    {
-                        "channel_name": "Prima Sport 1 Romania",
-                        "channel_id": "583"
-                    },
-                    {
-                        "channel_name": "Sportklub 1 Croatia",
-                        "channel_id": "101"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\u26bd Jamaica Premier League : Cavalier vs Mount Pleasant",
-                "channels": [
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1202"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\u26bd Jamaica Premier League : Portmore vs Arnett Gardens",
-                "channels": [
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1203"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\u26bd Jamaica Premier League : Racing United vs Molynes",
-                "channels": [
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1204"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\u26bd Jamaica Premier League : Tivoli vs Tru-Juice",
-                "channels": [
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1205"
-                    }
-                ]
-            },
-            {
-                "time": "20:05",
-                "event": "\u26bd USA - Major Arena Soccer League : Lehigh Valley Spirits \ud83c\uddfa\ud83c\uddf8 vs Tacoma Stars \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Fox Soccer Plus",
-                        "channel_id": "756"
-                    }
-                ]
-            },
-            {
-                "time": "21:05",
-                "event": "\u26bd USA - Major Arena Soccer League : St. Louis Ambush \ud83c\uddfa\ud83c\uddf8 vs Kansas City Comets \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "CBS Sports Golazo",
-                        "channel_id": "910"
-                    }
-                ]
-            },
-            {
-                "time": "04:00",
-                "event": "\u26bd Australia - A-League : Auckland FC \ud83c\uddf3\ud83c\uddff vs Adelaide United \ud83c\udde6\ud83c\uddfa",
-                "channels": [
-                    {
-                        "channel_name": "TNT Sports 1 UK",
-                        "channel_id": "31"
-                    },
-                    {
-                        "channel_name": "Sky Sport 1 NZ",
-                        "channel_id": "588"
-                    }
-                ]
-            }
-        ],
-        "Cricket \ud83c\udfcf": [
-            {
-                "time": "05:00",
-                "event": "\ud83c\udfcf Big Bash League Cricket : Melbourne Renegades \ud83c\udde6\ud83c\uddfa vs Sydney Sixers \ud83c\udde6\ud83c\uddfa",
-                "channels": [
-                    {
-                        "channel_name": "Willow Cricket",
-                        "channel_id": "346"
-                    }
-                ]
-            },
-            {
-                "time": "08:15",
-                "event": "\ud83c\udfcf Big Bash League : Adelaide Strikers \ud83c\udde6\ud83c\uddfa vs Melbourne Stars \ud83c\udde6\ud83c\uddfa",
-                "channels": [
-                    {
-                        "channel_name": "Willow Cricket",
-                        "channel_id": "346"
-                    },
-                    {
-                        "channel_name": "Sky Sports Cricket UK",
-                        "channel_id": "65"
-                    },
-                    {
-                        "channel_name": "Sky Sport 1 NZ",
-                        "channel_id": "588"
-                    },
-                    {
-                        "channel_name": "Astro Cricket",
-                        "channel_id": "370"
-                    },
-                    {
-                        "channel_name": "Sky Sports Main Event",
-                        "channel_id": "38"
-                    },
-                    {
-                        "channel_name": "SuperSport Cricket",
-                        "channel_id": "368"
-                    },
-                    {
-                        "channel_name": "SuperSport Grandstand",
-                        "channel_id": "412"
-                    }
-                ]
-            },
-            {
-                "time": "13:00",
-                "event": "\ud83c\udfcf Street Cricket Men's : Sukkar Strikers \ud83c\uddf5\ud83c\uddf0 vs Lahore Lions \ud83c\uddf5\ud83c\uddf0",
-                "channels": [
-                    {
-                        "channel_name": "NLSE USA",
-                        "channel_id": "17"
-                    }
-                ]
-            },
-            {
-                "time": "16:45",
-                "event": "\ud83c\udfcf Street Cricket Men's : Quetta Querbans \ud83c\uddf5\ud83c\uddf0 vs Hyderabad Hunters \ud83c\uddf5\ud83c\uddf0",
-                "channels": [
-                    {
-                        "channel_name": "NLSE USA",
-                        "channel_id": "17"
-                    }
-                ]
-            }
-        ],
-        "Tennis \ud83c\udfbe": [
-            {
-                "time": "02:00",
-                "event": "\ud83c\udfbe United Cup : Croatia \ud83c\udded\ud83c\uddf7 vs Kazakhstan \ud83c\uddf0\ud83c\uddff",
-                "channels": [
-                    {
-                        "channel_name": "Tennis Channel",
-                        "channel_id": "40"
-                    },
-                    {
-                        "channel_name": "Sky Sports Tennis UK",
-                        "channel_id": "46"
-                    },
-                    {
-                        "channel_name": "Sky Sport 4 NZ",
-                        "channel_id": "591"
-                    },
-                    {
-                        "channel_name": "Sky Sports Main Event",
-                        "channel_id": "38"
-                    },
-                    {
-                        "channel_name": "Sky Sports+ UK",
-                        "channel_id": "36"
-                    },
-                    {
-                        "channel_name": "Polsat Sport Poland",
-                        "channel_id": "47"
-                    },
-                    {
-                        "channel_name": "Eleven Sport 1 Poland",
-                        "channel_id": "71"
-                    },
-                    {
-                        "channel_name": "Polsat Sport Premium 1 Poland",
-                        "channel_id": "991"
-                    },
-                    {
-                        "channel_name": "beIN Sports 4 Max France",
-                        "channel_id": "494"
-                    },
-                    {
-                        "channel_name": "Sport TV2 Portugal",
-                        "channel_id": "74"
-                    },
-                    {
-                        "channel_name": "MAX Sport 2 Bulgaria",
-                        "channel_id": "473"
-                    },
-                    {
-                        "channel_name": "TV2 Sport Denmark",
-                        "channel_id": "810"
-                    },
-                    {
-                        "channel_name": "Sport 5 Plus Israel",
-                        "channel_id": "145"
-                    }
-                ]
-            }
-        ],
-        "Wrestling (TNA) \ud83e\udd3c": [
-            {
-                "time": "01:00",
-                "event": "\ud83e\udd3c TNA iMPACT! \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "AMC USA",
-                        "channel_id": "303"
-                    },
-                    {
-                        "channel_name": "Sportsnet 360 Canada",
-                        "channel_id": "409"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "5019"
-                    }
-                ]
-            }
-        ],
-        "Am. Football (NCAAF) \ud83c\udfc8": [
-            {
-                "time": "17:00",
-                "event": "\ud83c\udfc8 NCAAF : Florida \ud83c\uddfa\ud83c\uddf8 vs Nebraska \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "ESPN USA",
-                        "channel_id": "44"
-                    },
-                    {
-                        "channel_name": "ESPN Deportes",
-                        "channel_id": "375"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc8 NCAAF : Southern Methodist \ud83c\uddfa\ud83c\uddf8 vs UCLA \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "CBS USA",
-                        "channel_id": "52"
-                    },
-                    {
-                        "channel_name": "CBSNY USA",
-                        "channel_id": "767"
-                    }
-                ]
-            },
-            {
-                "time": "20:45",
-                "event": "\ud83c\udfc8 NCAAF : USC \ud83c\uddfa\ud83c\uddf8 vs Mississippi \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "ESPN USA",
-                        "channel_id": "44"
-                    },
-                    {
-                        "channel_name": "ESPN Deportes",
-                        "channel_id": "375"
-                    },
-                    {
-                        "channel_name": "ESPN3 Brazil",
-                        "channel_id": "83"
-                    }
-                ]
-            },
-            {
-                "time": "00:30",
-                "event": "\ud83c\udfc8 NCAAF : Baylor \ud83c\uddfa\ud83c\uddf8 vs Missouri \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "ESPN USA",
-                        "channel_id": "44"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1210"
-                    },
-                    {
-                        "channel_name": "ESPN3 Brazil",
-                        "channel_id": "83"
-                    }
-                ]
-            }
-        ],
-        "Am. Football (NFL) \ud83c\udfc8": [
-            {
-                "time": "01:15",
-                "event": "\ud83c\udfc8 NFL : Cincinnati Bengals \ud83c\uddfa\ud83c\uddf8 vs Baltimore Ravens \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "NFL Sunday Ticket",
-                        "channel_id": "1"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1214"
-                    },
-                    {
-                        "channel_name": "Sky Sports NFL UK",
-                        "channel_id": "37"
-                    },
-                    {
-                        "channel_name": "Sky Sports Main Event",
-                        "channel_id": "38"
-                    },
-                    {
-                        "channel_name": "RDS 2 CA",
-                        "channel_id": "840"
-                    },
-                    {
-                        "channel_name": "TSN1",
-                        "channel_id": "111"
-                    },
-                    {
-                        "channel_name": "TSN4",
-                        "channel_id": "114"
-                    },
-                    {
-                        "channel_name": "TSN5",
-                        "channel_id": "115"
-                    },
-                    {
-                        "channel_name": "beIN Sports 1 France",
-                        "channel_id": "116"
-                    },
-                    {
-                        "channel_name": "ESPN 1 NL",
-                        "channel_id": "379"
-                    },
-                    {
-                        "channel_name": "RTL DE",
-                        "channel_id": "740"
-                    },
-                    {
-                        "channel_name": "Sky Sport Top Event DE",
-                        "channel_id": "556"
-                    },
-                    {
-                        "channel_name": "Arena 2 Premium Serbia",
-                        "channel_id": "135"
-                    },
-                    {
-                        "channel_name": "DAZN Eleven 1 Portugal",
-                        "channel_id": "455"
-                    },
-                    {
-                        "channel_name": "Arena Sport 1 Croatia",
-                        "channel_id": "432"
-                    },
-                    {
-                        "channel_name": "Fox Sports 3 Argentina",
-                        "channel_id": "789"
-                    },
-                    {
-                        "channel_name": "beIN SPORTS English 1",
-                        "channel_id": "61"
-                    },
-                    {
-                        "channel_name": "beIN SPORTS 1",
-                        "channel_id": "91"
-                    },
-                    {
-                        "channel_name": "Sport 5 Live Israel",
-                        "channel_id": "146"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "5049"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "5025"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "4030"
-                    }
-                ]
-            }
-        ],
-        "Basketball \ud83c\udfc0": [
-            {
-                "time": "08:30",
-                "event": "\ud83c\udfc0 Australia NBL : Cairns Taipans \ud83c\udde6\ud83c\uddfa vs New Zealand Breakers \ud83c\uddf3\ud83c\uddff",
-                "channels": [
-                    {
-                        "channel_name": "Sportklub 1 Croatia",
-                        "channel_id": "101"
-                    }
-                ]
-            }
-        ],
-        "NBA G-League Basketball \ud83c\udfc0": [
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfc0 NBA G-League : Maine Celtics \ud83c\uddfa\ud83c\uddf8 vs Motor City Cruise \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "NBCS Boston",
-                        "channel_id": "754"
-                    }
-                ]
-            }
-        ],
-        "NBA Basketball \ud83c\udfc0": [
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfc0 NBA : San Antonio Spurs \ud83c\uddfa\ud83c\uddf8 vs Charlotte Hornets \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "NBA League Pass",
-                        "channel_id": "5"
-                    },
-                    {
-                        "channel_name": "Sportsnet One",
-                        "channel_id": "411"
-                    },
-                    {
-                        "channel_name": "NBA TV USA",
-                        "channel_id": "404"
-                    },
-                    {
-                        "channel_name": "TVP Sport Poland",
-                        "channel_id": "128"
-                    },
-                    {
-                        "channel_name": "Sport 5 Israel",
-                        "channel_id": "144"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\ud83c\udfc0 NBA : Milwaukee Bucks \ud83c\uddfa\ud83c\uddf8 vs Atlanta Hawks \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "NBA League Pass",
-                        "channel_id": "6"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\ud83c\udfc0 NBA : LA Clippers \ud83c\uddfa\ud83c\uddf8 vs Cleveland Cavaliers \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "NBA League Pass",
-                        "channel_id": "7"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\ud83c\udfc0 NBA : Orlando Magic \ud83c\uddfa\ud83c\uddf8 vs Indiana Pacers \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "NBA League Pass",
-                        "channel_id": "8"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfc0 NBA : Denver Nuggets \ud83c\uddfa\ud83c\uddf8 vs Minnesota Timberwolves \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "NBA League Pass",
-                        "channel_id": "3"
-                    },
-                    {
-                        "channel_name": "Altitude USA",
-                        "channel_id": "923"
-                    }
-                ]
-            },
-            {
-                "time": "23:00",
-                "event": "\ud83c\udfc0 NBA : Brooklyn Nets \ud83c\uddfa\ud83c\uddf8 vs Sacramento Kings \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "NBA League Pass",
-                        "channel_id": "4"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1209"
-                    },
-                    {
-                        "channel_name": "YES USA",
-                        "channel_id": "763"
-                    },
-                    {
-                        "channel_name": "NBCS California",
-                        "channel_id": "755"
-                    },
-                    {
-                        "channel_name": "Backup Stream (Home)",
-                        "channel_id": "5011"
-                    },
-                    {
-                        "channel_name": "Backup Stream (Away)",
-                        "channel_id": "5012"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "4070"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "5040"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfc0 NBA : Los Angeles Lakers \ud83c\uddfa\ud83c\uddf8 vs New Orleans Pelicans \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "NBA League Pass",
-                        "channel_id": "5"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1213"
-                    },
-                    {
-                        "channel_name": "Spectrum SportsNet USA",
-                        "channel_id": "982"
-                    },
-                    {
-                        "channel_name": "Backup Stream (Home)",
-                        "channel_id": "5013"
-                    },
-                    {
-                        "channel_name": "Backup Stream (Away)",
-                        "channel_id": "5014"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "4071"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "5043"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfc0 NBA : Miami Heat \ud83c\uddfa\ud83c\uddf8 vs Oklahoma City Thunder \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "NBA League Pass",
-                        "channel_id": "6"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1212"
-                    },
-                    {
-                        "channel_name": "Sportsnet One",
-                        "channel_id": "411"
-                    },
-                    {
-                        "channel_name": "Arena 1 Premium Serbia",
-                        "channel_id": "134"
-                    },
-                    {
-                        "channel_name": "MagentaSport 4 Greece",
-                        "channel_id": "625"
-                    },
-                    {
-                        "channel_name": "Backup Stream (Home)",
-                        "channel_id": "5015"
-                    },
-                    {
-                        "channel_name": "Backup Stream (Away)",
-                        "channel_id": "5016"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "4072"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "5044"
-                    }
-                ]
-            },
-            {
-                "time": "02:00",
-                "event": "\ud83c\udfc0 NBA : New York Knicks \ud83c\uddfa\ud83c\uddf8 vs Phoenix Suns \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "NBA League Pass",
-                        "channel_id": "7"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1216"
-                    },
-                    {
-                        "channel_name": "NBA TV USA",
-                        "channel_id": "404"
-                    },
-                    {
-                        "channel_name": "MSG USA",
-                        "channel_id": "765"
-                    },
-                    {
-                        "channel_name": "Sport 5 Israel",
-                        "channel_id": "144"
-                    },
-                    {
-                        "channel_name": "Backup Stream (Home)",
-                        "channel_id": "5017"
-                    },
-                    {
-                        "channel_name": "Backup Stream (Away)",
-                        "channel_id": "5018"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "4073"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "5045"
-                    }
-                ]
-            }
-        ],
-        "Men's College Basketball \ud83c\udfc0": [
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Monmouth \ud83c\uddfa\ud83c\uddf8 vs Stony Brook \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "SportsNet New York",
-                        "channel_id": "759"
-                    },
-                    {
-                        "channel_name": "NBCS Philadelphia",
-                        "channel_id": "777"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Southern Mississippi vs Georgia State",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Troy vs Appalachian State",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Sarah Lawrence vs Columbia",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Drexel \ud83c\uddfa\ud83c\uddf8 vs William &amp; Mary \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "CBS Sports Network",
-                        "channel_id": "308"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : North Alabama vs Bellarmine",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Austin Peay vs Queens University",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Florida Gulf Coast vs Central Arkansas",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : UL Monroe vs Old Dominion",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Arkansas State vs James Madison",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Jacksonville vs UT Arlington",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : West Georgia vs Lipscomb",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Louisiana vs Georgia Southern",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Louisiana Tech vs Coastal Carolina",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Northeastern \ud83c\uddfa\ud83c\uddf8 vs Charleston \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "CBS Sports Network",
-                        "channel_id": "308"
-                    }
-                ]
-            },
-            {
-                "time": "20:30",
-                "event": "\ud83c\udfc0 Men's College Basketball : Missouri State vs Sam Houston",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : North Florida vs Abilene Christian",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : CSU Northridge vs Sacramento State",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : CSU Bakersfield vs Utah Valley",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Northern Arizona vs Weber State",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : South Alabama vs Marshall",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Florida International vs New Mexico State",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Eastern Kentucky vs West Florida",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Portland State vs Montana State",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:30",
-                "event": "\ud83c\udfc0 Men's College Basketball : Southeast Missouri State vs Eastern Illinois",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "22:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : UC San Diego vs CSU Fullerton",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "22:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Cal Poly vs UC Riverside",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "22:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Middle Tennessee vs Jacksonville State",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "22:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Southern Utah vs Eastern Washington",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "23:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Northern Colorado vs Montana",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "23:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : UC Irvine vs Long Beach State",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "23:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Charlotte \ud83c\uddfa\ud83c\uddf8 vs Florida Atlantic \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "ESPNU USA",
-                        "channel_id": "316"
-                    }
-                ]
-            },
-            {
-                "time": "23:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Western Kentucky \ud83c\uddfa\ud83c\uddf8 vs Kennesaw State \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "ESPN2 USA",
-                        "channel_id": "45"
-                    }
-                ]
-            },
-            {
-                "time": "00:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Connecticut \ud83c\uddfa\ud83c\uddf8 vs Butler \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "FOX Sports 1 USA",
-                        "channel_id": "39"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : North Texas \ud83c\uddfa\ud83c\uddf8 vs Wichita State \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "ESPNU USA",
-                        "channel_id": "316"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Cornell \ud83c\uddfa\ud83c\uddf8 vs Gonzaga \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "CW USA",
-                        "channel_id": "300"
-                    },
-                    {
-                        "channel_name": "CW PIX 11 USA",
-                        "channel_id": "280"
-                    }
-                ]
-            },
-            {
-                "time": "01:30",
-                "event": "\ud83c\udfc0 Men's College Basketball : Tennessee State vs Southern Indiana",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "02:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : UC Santa Barbara vs California Baptist",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "02:00",
-                "event": "\ud83c\udfc0 Men's College Basketball : Utah Tech vs Idaho",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            }
-        ],
-        "Women's College Basketball \ud83c\udfc0": [
-            {
-                "time": "17:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Louisville vs Boston College",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "17:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : New Orleans vs East Texas A&amp;M University",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Vermont vs Maine",
-                "channels": [
-                    {
-                        "channel_name": "NESN USA",
-                        "channel_id": "762"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Marquette vs Providence",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : UT Rio Grande Valley vs Incarnate Word",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Southern Illinois vs Evansville",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Robert Morris vs Detroit Mercy",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Oakland vs Northern Kentucky",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Wright State vs IU Indianapolis",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Purdue Fort Wayne vs Milwaukee",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : SMU vs Wake Forest",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : UMBC vs Binghamton",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Texas vs University of Georgia",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Little Rock vs Stetson",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Bellarmine vs North Alabama",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Northwestern State vs Nicholls",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Northern Iowa vs Indiana State",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Houston Christian vs Texas A&amp;M-CC",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Stephen F. Austin vs McNeese",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Southeast Missouri State vs Eastern Illinois",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Cleveland State vs Green Bay",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Northern Illinois vs Youngstown State",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Abilene Christian vs North Florida",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Central Arkansas vs Florida Gulf Coast",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Tarleton State vs Jacksonville",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Virginia Tech vs Pittsburgh",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Miami vs NC State",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Florida State vs Georgia Tech",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Lipscomb vs West Georgia",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Queens University vs Austin Peay",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : UAlbany vs UMass Lowell",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Kentucky vs Florida",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Tennessee vs Texas A&amp;M",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Georgia Southern vs Louisiana",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Memphis vs Tulsa",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Weber State vs Northern Arizona",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Sacramento State vs CSU Northridge",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : SE Louisiana vs Lamar",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : San Francisco vs Pepperdine",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Santa Clara vs Denver",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Montana vs Northern Colorado",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Idaho vs Utah Tech",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Bryant vs New Hampshire",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Mississippi State vs Missouri",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "22:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : St. Mary's vs San Diego",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "22:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : UConn vs Xavier",
-                "channels": [
-                    {
-                        "channel_name": "FOX Sports 1 USA",
-                        "channel_id": "39"
-                    }
-                ]
-            },
-            {
-                "time": "22:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : California vs Notre Dame",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "22:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Long Beach State vs UC Irvine",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "22:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : CSU Fullerton vs UC San Diego",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "22:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Seattle U vs Loyola Marymount",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "22:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Portland vs Pacific",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "22:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Montana State vs Portland State",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "22:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Old Dominion vs UL Monroe",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "23:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : North Carolina vs Syracuse",
-                "channels": [
-                    {
-                        "channel_name": "ACC Network USA",
-                        "channel_id": "664"
-                    }
-                ]
-            },
-            {
-                "time": "23:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Tennessee State vs Southern Indiana",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "23:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Stanford vs Clemson",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : LSU vs Auburn",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Illinois State vs Murray State",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : UC Riverside vs Cal Poly",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Appalachian State vs Southern Mississippi",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Alabama vs South Carolina",
-                "channels": [
-                    {
-                        "channel_name": "SEC Network USA",
-                        "channel_id": "385"
-                    }
-                ]
-            },
-            {
-                "time": "00:30",
-                "event": "\ud83c\udfc0 Women's College Basketball : Georgia State vs South Alabama",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:30",
-                "event": "\ud83c\udfc0 Women's College Basketball : Coastal Carolina vs Louisiana Tech",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Duke vs Virginia",
-                "channels": [
-                    {
-                        "channel_name": "ACC Network USA",
-                        "channel_id": "664"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Oklahoma vs Mississippi",
-                "channels": [
-                    {
-                        "channel_name": "ESPN2 USA",
-                        "channel_id": "45"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Utah Valley vs CSU Bakersfield",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "01:30",
-                "event": "\ud83c\udfc0 Women's College Basketball : Eastern Washington vs Southern Utah",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "02:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : California Baptist vs UC Santa Barbara",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "02:00",
-                "event": "\ud83c\udfc0 Women's College Basketball : Arkansas vs Vanderbilt",
-                "channels": [
-                    {
-                        "channel_name": "SEC Network USA",
-                        "channel_id": "385"
-                    }
-                ]
-            }
-        ],
-        "Gymnastics \ud83e\udd38": [
-            {
-                "time": "11:15",
-                "event": "\ud83e\udd38 Four Hills | Event 2 Garmisch-Partenkirchen \ud83c\udde9\ud83c\uddea | Women's HS 142 | Qualifying",
-                "channels": [
-                    {
-                        "channel_name": "TNT Sports 1 UK",
-                        "channel_id": "31"
-                    }
-                ]
-            },
-            {
-                "time": "15:15",
-                "event": "\ud83e\udd38 Four Hills | Event 2 Garmisch-Partenkirchen \ud83c\udde9\ud83c\uddea | Men's HS 142 | Qualifying",
-                "channels": [
-                    {
-                        "channel_name": "TNT Sports 1 UK",
-                        "channel_id": "31"
-                    }
-                ]
-            }
-        ],
-        "Horse Racing \ud83c\udfc7": [
-            {
-                "time": "10:45",
-                "event": "\ud83d\udc0e Live racing from around the UK \ud83c\uddec\ud83c\udde7",
-                "channels": [
-                    {
-                        "channel_name": "Sky Sports Racing UK",
-                        "channel_id": "554"
-                    }
-                ]
-            },
-            {
-                "time": "13:30",
-                "event": "\ud83d\udc0e Live racing from Warwick and Punchestown \ud83c\uddec\ud83c\udde7\ud83c\uddee\ud83c\uddea",
-                "channels": [
-                    {
-                        "channel_name": "Racing TV UK",
-                        "channel_id": "555"
-                    }
-                ]
-            },
-            {
-                "time": "17:00",
-                "event": "\ud83d\udc0e America's Day At the Races \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Fox Sports 2 USA",
-                        "channel_id": "758"
-                    }
-                ]
-            }
-        ],
-        "KHL/MHL Ice Hockey \ud83c\udfd2": [
-            {
-                "time": "01:04",
-                "event": "Russia KHL/MHL",
-                "channels": [
-                    {
-                        "channel_name": "KHL TV",
-                        "channel_id": "938"
-                    }
-                ]
-            },
-            {
-                "time": "01:04",
-                "event": "Russia KHL/MHL",
-                "channels": [
-                    {
-                        "channel_name": "KHL Prime",
-                        "channel_id": "939"
-                    }
-                ]
-            }
-        ],
-        "Ice Hockey \ud83c\udfd2": [
-            {
-                "time": "12:00",
-                "event": "\ud83c\udfd2 DEL : \ud83c\udde9\ud83c\uddea Kolner vs Bremerhaven \ud83c\udde9\ud83c\uddea",
-                "channels": [
-                    {
-                        "channel_name": "Magenta Sport 301",
-                        "channel_id": "4"
-                    }
-                ]
-            },
-            {
-                "time": "15:00",
-                "event": "\ud83c\udfd2 Elite League : \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7f Glasgow Clan vs Dundee Stars \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc73\udb40\udc63\udb40\udc74\udb40\udc7f",
-                "channels": [
-                    {
-                        "channel_name": "Viaplay Sports 2 UK",
-                        "channel_id": "550"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfd2 Spengler Cup M\u00e4nner, Final : \ud83c\uddf7\ud83c\uddfa Russia vs Match Igra \ud83c\udded\ud83c\uddf7",
-                "channels": [
-                    {
-                        "channel_name": "SRF Zwei",
-                        "channel_id": "439"
-                    },
-                    {
-                        "channel_name": "Arena Sport 1 Croatia",
-                        "channel_id": "432"
-                    },
-                    {
-                        "channel_name": "Arena 2 Premium Serbia",
-                        "channel_id": "135"
-                    },
-                    {
-                        "channel_name": "Sport 2 Israel",
-                        "channel_id": "141"
-                    }
-                ]
-            }
-        ],
-        "World U20 Ice Hockey \ud83c\udfd2": [
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfd2 World Championship U20 : \ud83c\uddf1\ud83c\uddfb Latvia U20 vs Switzerland U20 \ud83c\udde8\ud83c\udded",
-                "channels": [
-                    {
-                        "channel_name": "NHL Network USA",
-                        "channel_id": "663"
-                    },
-                    {
-                        "channel_name": "TSN1",
-                        "channel_id": "111"
-                    },
-                    {
-                        "channel_name": "TSN4",
-                        "channel_id": "114"
-                    }
-                ]
-            },
-            {
-                "time": "20:30",
-                "event": "\ud83c\udfd2 World Championship U20 : \ud83c\uddeb\ud83c\uddee Finland U20 vs Slovakia U20 \ud83c\uddf8\ud83c\uddf0",
-                "channels": [
-                    {
-                        "channel_name": "TSN5",
-                        "channel_id": "115"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1206"
-                    },
-                    {
-                        "channel_name": "TSN3",
-                        "channel_id": "113"
-                    },
-                    {
-                        "channel_name": "JOJ \u0160port SK",
-                        "channel_id": "1052"
-                    },
-                    {
-                        "channel_name": "CT sport CZ",
-                        "channel_id": "1033"
-                    }
-                ]
-            },
-            {
-                "time": "23:00",
-                "event": "\ud83c\udfd2 World Championship U20 : \ud83c\udde8\ud83c\uddff Czech Republic U20 vs Canada U20 \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "NHL Network USA",
-                        "channel_id": "663"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1207"
-                    },
-                    {
-                        "channel_name": "TSN1",
-                        "channel_id": "111"
-                    },
-                    {
-                        "channel_name": "TSN4",
-                        "channel_id": "114"
-                    },
-                    {
-                        "channel_name": "RDS CA",
-                        "channel_id": "839"
-                    },
-                    {
-                        "channel_name": "CT sport CZ",
-                        "channel_id": "1033"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "5042"
-                    }
-                ]
-            },
-            {
-                "time": "01:30",
-                "event": "\ud83c\udfd2 World Championship U20 : \ud83c\uddfa\ud83c\uddf8 USA U20 vs Sweden U20 \ud83c\uddf8\ud83c\uddea",
-                "channels": [
-                    {
-                        "channel_name": "NHL Network USA",
-                        "channel_id": "663"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1215"
-                    },
-                    {
-                        "channel_name": "RDS CA",
-                        "channel_id": "839"
-                    },
-                    {
-                        "channel_name": "TSN2",
-                        "channel_id": "112"
-                    },
-                    {
-                        "channel_name": "SVT1 Sweden",
-                        "channel_id": "2"
-                    }
-                ]
-            }
-        ],
-        "NHL Ice Hockey \ud83c\udfd2": [
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfd2 NHL : Pittsburgh Penguins vs Ottawa Senators \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "NHL Gamecenter",
-                        "channel_id": "9"
-                    },
-                    {
-                        "channel_name": "TSN5",
-                        "channel_id": "115"
-                    },
-                    {
-                        "channel_name": "RDS 2 CA",
-                        "channel_id": "840"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfd2 NHL : Carolina Hurricanes vs Detroit Red Wings",
-                "channels": [
-                    {
-                        "channel_name": "NHL Gamecenter",
-                        "channel_id": "10"
-                    },
-                    {
-                        "channel_name": "Sky Sport Austria 1",
-                        "channel_id": "559"
-                    },
-                    {
-                        "channel_name": "Sky Sport Mix DE",
-                        "channel_id": "557"
-                    },
-                    {
-                        "channel_name": "Sky Sport Top Event DE",
-                        "channel_id": "556"
-                    },
-                    {
-                        "channel_name": "Sport 5 Stars Israel",
-                        "channel_id": "147"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfd2 NHL : Montreal Canadiens \ud83c\udde8\ud83c\udde6 vs Tampa Bay Lightning",
-                "channels": [
-                    {
-                        "channel_name": "NHL Gamecenter",
-                        "channel_id": "11"
-                    },
-                    {
-                        "channel_name": "Viaplay Sports 1 UK",
-                        "channel_id": "451"
-                    },
-                    {
-                        "channel_name": "TSN2",
-                        "channel_id": "112"
-                    },
-                    {
-                        "channel_name": "RDS CA",
-                        "channel_id": "839"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfd2 NHL : Washington Capitals vs Columbus Blue Jackets",
-                "channels": [
-                    {
-                        "channel_name": "NHL Gamecenter",
-                        "channel_id": "12"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\ud83c\udfd2 NHL : St. Louis Blues vs Vegas Golden Knights",
-                "channels": [
-                    {
-                        "channel_name": "NHL Gamecenter",
-                        "channel_id": "13"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1201"
-                    },
-                    {
-                        "channel_name": "Nova Sport 1 CZ",
-                        "channel_id": "1021"
-                    },
-                    {
-                        "channel_name": "V Sport Vinter",
-                        "channel_id": "16"
-                    }
-                ]
-            },
-            {
-                "time": "23:00",
-                "event": "\ud83c\udfd2 NHL : Colorado Avalanche vs Utah Mammoth",
-                "channels": [
-                    {
-                        "channel_name": "NHL Gamecenter",
-                        "channel_id": "9"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1208"
-                    },
-                    {
-                        "channel_name": "Viaplay Sports 2 UK",
-                        "channel_id": "550"
-                    },
-                    {
-                        "channel_name": "Sky Sport Mix DE",
-                        "channel_id": "557"
-                    },
-                    {
-                        "channel_name": "Sky Sport Top Event DE",
-                        "channel_id": "556"
-                    },
-                    {
-                        "channel_name": "Nova Sport 1 CZ",
-                        "channel_id": "1021"
-                    },
-                    {
-                        "channel_name": "ESPN2 Brazil",
-                        "channel_id": "82"
-                    },
-                    {
-                        "channel_name": "Arena 3 Premium Serbia",
-                        "channel_id": "139"
-                    },
-                    {
-                        "channel_name": "MAX Sport 1 Bulgaria",
-                        "channel_id": "472"
-                    },
-                    {
-                        "channel_name": "beIN Sports MAX 5 France",
-                        "channel_id": "495"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "4055"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "5046"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfd2 NHL : Winnipeg Jets vs Calgary Flames \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "NHL Gamecenter",
-                        "channel_id": "10"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1211"
-                    },
-                    {
-                        "channel_name": "TSN3",
-                        "channel_id": "113"
-                    },
-                    {
-                        "channel_name": "V Sport Vinter",
-                        "channel_id": "16"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "4056"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "5047"
-                    }
-                ]
-            },
-            {
-                "time": "02:00",
-                "event": "\ud83c\udfd2 NHL : New York Rangers vs Dallas Stars",
-                "channels": [
-                    {
-                        "channel_name": "NHL Gamecenter",
-                        "channel_id": "11"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1217"
-                    },
-                    {
-                        "channel_name": "Sky Sport Mix DE",
-                        "channel_id": "557"
-                    },
-                    {
-                        "channel_name": "V Sport Premium",
-                        "channel_id": "572"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "4057"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "5048"
-                    }
-                ]
-            }
-        ],
-        "Men's College Ice Hockey \ud83c\udfd2": [
-            {
-                "time": "00:00",
-                "event": "\ud83c\udfd2 NCAA Men's Ice Hockey : Niagara vs Penn State",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            }
-        ],
-        "Women's College Ice Hockey \ud83c\udfd2": [
-            {
-                "time": "23:30",
-                "event": "\ud83c\udfd2 NCAA Women's : Bemidji State vs Boston College",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            }
-        ],
-        "AHL Ice Hockey \ud83c\udfd2": [
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfd2 AHL : Abbotsford Canucks \ud83c\udde8\ud83c\udde6 vs Manitoba Moose \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "22:00",
-                "event": "\ud83c\udfd2 AHL : Chicago Wolves vs Rockford IceHogs",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "23:00",
-                "event": "\ud83c\udfd2 AHL : Milwaukee Admirals vs Grand Rapids Griffins",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "23:00",
-                "event": "\ud83c\udfd2 AHL : Colorado Eagles vs Tucson Roadrunners",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:00",
-                "event": "\ud83c\udfd2 AHL : Texas Stars vs Iowa Wild",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfd2 AHL : San Diego Gulls vs Coachella Valley Firebirds",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfd2 AHL : San Jose Barracuda vs Ontario Reign",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            }
-        ],
-        "ECHL Ice Hockey \ud83c\udfd2": [
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfd2 ECHL : Trenton Ironhawks vs Maine Mariners",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "18:05",
-                "event": "\ud83c\udfd2 ECHL : Tahoe Knight Monsters vs Cincinnati Cyclones",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\ud83c\udfd2 ECHL : Greensboro Gargoyles vs Adirondack Thunder",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\ud83c\udfd2 ECHL : Norfolk Admirals vs Reading Royals",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfd2 ECHL : Savannah Ghost Pirates vs Allen Americans",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "22:00",
-                "event": "\ud83c\udfd2 ECHL : Orlando Solar Bears vs Jacksonville IceMen",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "23:00",
-                "event": "\ud83c\udfd2 ECHL : Toledo Walleye vs Kalamazoo Wings",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "23:05",
-                "event": "\ud83c\udfd2 ECHL : Atlanta Gladiators vs Greenville Swamp Rabbits",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "23:10",
-                "event": "\ud83c\udfd2 ECHL : Bloomington Bison vs Wheeling Nailers",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:05",
-                "event": "\ud83c\udfd2 ECHL : Rapid City Rush vs Wichita Thunder",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:35",
-                "event": "\ud83c\udfd2 ECHL : Indy Fuel vs Fort Wayne Komets",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "01:05",
-                "event": "\ud83c\udfd2 ECHL : Tulsa Oilers vs Kansas City",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            }
-        ],
-        "OHL Ice Hockey \ud83c\udfd2": [
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfd2 OHL : Brampton Steelheads \ud83c\udde8\ud83c\udde6 vs North Bay Battalion \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:05",
-                "event": "\ud83c\udfd2 OHL : Oshawa Generals \ud83c\udde8\ud83c\udde6 vs Peterborough Petes \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:05",
-                "event": "\ud83c\udfd2 OHL : Saginaw Spirit vs Windsor Spitfires \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "20:05",
-                "event": "\ud83c\udfd2 OHL : Ottawa 67s \ud83c\udde8\ud83c\udde6 vs Kingston Frontenacs \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfd2 OHL : Sarnia Sting \ud83c\udde8\ud83c\udde6 vs London Knights \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "23:00",
-                "event": "\ud83c\udfd2 OHL : Brantford Bulldogs \ud83c\udde8\ud83c\udde6 vs Erie Otters",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "23:00",
-                "event": "\ud83c\udfd2 OHL : Guelph Storm \ud83c\udde8\ud83c\udde6 vs Niagara IceDogs \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:30",
-                "event": "\ud83c\udfd2 OHL : Owen Sound Attack \ud83c\udde8\ud83c\udde6 vs Barrie Colts \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            }
-        ],
-        "PWHL Ice Hockey \ud83c\udfd2": [
-            {
-                "time": "22:00",
-                "event": "\ud83c\udfd2 PWHL : New York Sirens vs Seattle Torrent",
-                "channels": [
-                    {
-                        "channel_name": "Sportsnet One",
-                        "channel_id": "411"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfd2 PWHL : Hamilton Havoc W \ud83c\udde8\ud83c\udde6 vs Minnesota Frost",
-                "channels": []
-            }
-        ],
-        "QMJHL Ice Hockey \ud83c\udfd2": [
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfd2 QMJHL : Cape Breton Eagles \ud83c\udde8\ud83c\udde6 vs Halifax Mooseheads \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfd2 QMJHL : Newfoundland \ud83c\udde8\ud83c\udde6 vs Saint John Sea Dogs \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfd2 QMJHL : Chicoutimi Sagueneens \ud83c\udde8\ud83c\udde6 vs Baie-Comeau Drakkar \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfd2 QMJHL : Drummondville Voltigeurs \ud83c\udde8\ud83c\udde6 vs Quebec Remparts \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfd2 QMJHL : Blainville-Boisbriand Armada \ud83c\udde8\ud83c\udde6 vs Shawinigan Cataractes \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfd2 QMJHL : Gatineau Olympiques \ud83c\udde8\ud83c\udde6 vs Sherbrooke Phoenix \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfd2 QMJHL : Rouyn-Noranda Huskies \ud83c\udde8\ud83c\udde6 vs Val-D'Or Foreurs \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfd2 QMJHL : Rimouski Oceanic \ud83c\udde8\ud83c\udde6 vs Victoriaville Tigres \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "20:00",
-                "event": "\ud83c\udfd2 QMJHL : Charlottetown Islanders \ud83c\udde8\ud83c\udde6 vs Moncton Wildcats \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            }
-        ],
-        "SPHL Ice Hockey \ud83c\udfd2": [
-            {
-                "time": "00:15",
-                "event": "\ud83c\udfd2 SPHL : Peoria Rivermen vs Pee Dee IceCats",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            }
-        ],
-        "USHL Ice Hockey \ud83c\udfd2": [
-            {
-                "time": "00:05",
-                "event": "\ud83c\udfd2 USHL : Des Moines Buccaneers vs Dubuque Fighting Saints",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:05",
-                "event": "\ud83c\udfd2 USHL : Madison Capitols vs Green Bay Gamblers",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:05",
-                "event": "\ud83c\udfd2 USHL : Lincoln Stars vs Sioux Falls Stampede",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:10",
-                "event": "\ud83c\udfd2 USHL : Chicago Steel vs Muskegon Lumberjacks",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:35",
-                "event": "\ud83c\udfd2 USHL : Omaha Lancers vs Waterloo Black Hawks",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            }
-        ],
-        "Ski Jumping \ud83c\udfbf": [
-            {
-                "time": "11:10",
-                "event": "\ud83c\udfbf Garmisch-Partenkirchen \ud83c\udde9\ud83c\uddea | Women's HS 142 | Qualifying Four Hills | Event 2",
-                "channels": [
-                    {
-                        "channel_name": "TNT Sports 1 UK",
-                        "channel_id": "31"
-                    },
-                    {
-                        "channel_name": "CT sport CZ",
-                        "channel_id": "1033"
-                    },
-                    {
-                        "channel_name": "ORF 1",
-                        "channel_id": "14"
-                    },
-                    {
-                        "channel_name": "Das Erste",
-                        "channel_id": "739"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Poland",
-                        "channel_id": "57"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Spain",
-                        "channel_id": "524"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 France",
-                        "channel_id": "772"
-                    },
-                    {
-                        "channel_name": "Eurosport 1 SE",
-                        "channel_id": "231"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Italy",
-                        "channel_id": "878"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Greece",
-                        "channel_id": "41"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 PT",
-                        "channel_id": "903"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 CZ",
-                        "channel_id": "894"
-                    }
-                ]
-            },
-            {
-                "time": "12:45",
-                "event": "\ud83c\udfbf Garmisch-Partenkirchen \ud83c\udde9\ud83c\uddea | Women's HS 142 Four Hills | Event 2",
-                "channels": [
-                    {
-                        "channel_name": "TNT Sports 1 UK",
-                        "channel_id": "31"
-                    },
-                    {
-                        "channel_name": "CT sport CZ",
-                        "channel_id": "1033"
-                    },
-                    {
-                        "channel_name": "ORF 1",
-                        "channel_id": "14"
-                    },
-                    {
-                        "channel_name": "Das Erste",
-                        "channel_id": "739"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Poland",
-                        "channel_id": "57"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Spain",
-                        "channel_id": "524"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 France",
-                        "channel_id": "772"
-                    },
-                    {
-                        "channel_name": "Eurosport 1 SE",
-                        "channel_id": "231"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Italy",
-                        "channel_id": "878"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Greece",
-                        "channel_id": "41"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 PT",
-                        "channel_id": "903"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 CZ",
-                        "channel_id": "894"
-                    }
-                ]
-            },
-            {
-                "time": "15:15",
-                "event": "\ud83c\udfbf Garmisch-Partenkirchen \ud83c\udde9\ud83c\uddea | Men's HS 142 | Qualifying Four Hills | Event 2",
-                "channels": [
-                    {
-                        "channel_name": "TNT Sports 1 UK",
-                        "channel_id": "31"
-                    }
-                ]
-            }
-        ],
-        "Water polo \ud83e\udd3d": [
-            {
-                "time": "13:00",
-                "event": "\ud83e\udd3d Men's Water Polo: Sardinia Cup 2026, Matchday 3 : \ud83c\uddee\ud83c\uddf9 Italy vs. Croatia \ud83c\udded\ud83c\uddf7",
-                "channels": [
-                    {
-                        "channel_name": "Rai Sport 1 IT",
-                        "channel_id": "882"
-                    }
-                ]
-            }
-        ]
-    },
     "Friday 01st Jan 2027 - Schedule Time UK GMT": {
         "Upcoming Events": [
             {
@@ -3669,6 +360,10 @@
                     {
                         "channel_name": "Sky Sports+",
                         "channel_id": "59"
+                    },
+                    {
+                        "channel_name": "Sky Sports+ UK",
+                        "channel_id": "3036"
                     }
                 ]
             },
@@ -3687,6 +382,10 @@
                     {
                         "channel_name": "V Sport 1",
                         "channel_id": "1"
+                    },
+                    {
+                        "channel_name": "Sky Sports+ UK",
+                        "channel_id": "3038"
                     }
                 ]
             },
@@ -3701,6 +400,10 @@
                     {
                         "channel_name": "V Sport Extra",
                         "channel_id": "2"
+                    },
+                    {
+                        "channel_name": "Sky Sports+ UK",
+                        "channel_id": "3037"
                     }
                 ]
             },
@@ -3711,6 +414,10 @@
                     {
                         "channel_name": "Sky Sports+",
                         "channel_id": "76"
+                    },
+                    {
+                        "channel_name": "Sky Sports+",
+                        "channel_id": "3035"
                     }
                 ]
             },
@@ -3721,6 +428,10 @@
                     {
                         "channel_name": "Sky Sports+",
                         "channel_id": "77"
+                    },
+                    {
+                        "channel_name": "Sky Sports+",
+                        "channel_id": "3034"
                     }
                 ]
             },
@@ -3735,6 +446,10 @@
                     {
                         "channel_name": "V Sport Football",
                         "channel_id": "3"
+                    },
+                    {
+                        "channel_name": "Sky Sports+",
+                        "channel_id": "3033"
                     }
                 ]
             },
@@ -3745,6 +460,10 @@
                     {
                         "channel_name": "Sky Sports+",
                         "channel_id": "105"
+                    },
+                    {
+                        "channel_name": "Sky Sports+",
+                        "channel_id": "3032"
                     }
                 ]
             },
@@ -3763,6 +482,14 @@
                     {
                         "channel_name": "V Sport Premium",
                         "channel_id": "572"
+                    },
+                    {
+                        "channel_name": "CBS Sports Network",
+                        "channel_id": "3008"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4110"
                     }
                 ]
             },
@@ -3773,6 +500,10 @@
                     {
                         "channel_name": "Sky Sports+",
                         "channel_id": "107"
+                    },
+                    {
+                        "channel_name": "Sky Sports+",
+                        "channel_id": "3031"
                     }
                 ]
             }
@@ -3785,6 +516,10 @@
                     {
                         "channel_name": "Sky Sports+",
                         "channel_id": "108"
+                    },
+                    {
+                        "channel_name": "Sky Sports+",
+                        "channel_id": "3039"
                     }
                 ]
             },
@@ -3995,6 +730,10 @@
                         "channel_id": "35"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1201"
+                    },
+                    {
                         "channel_name": "CBS Sports Network",
                         "channel_id": "308"
                     },
@@ -4073,6 +812,18 @@
                     {
                         "channel_name": "Sport 1 Israel",
                         "channel_id": "140"
+                    },
+                    {
+                        "channel_name": "Sky Sports Football UK",
+                        "channel_id": "3005"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4109"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4110"
                     }
                 ]
             },
@@ -4083,6 +834,20 @@
                     {
                         "channel_name": "Thmanyah",
                         "channel_id": "5"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203"
+                    }
+                ]
+            },
+            {
+                "time": "13:00",
+                "event": "\u26bd Tanzania \ud83c\uddf9\ud83c\uddff - Ligi Kuu Bara \u2013 Coastal Union FC \ud83c\uddf9\ud83c\uddff vs Mbeya City FC \ud83c\uddf9\ud83c\uddff",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202"
                     }
                 ]
             },
@@ -4155,6 +920,14 @@
                     {
                         "channel_name": "Sportklub 1 Croatia",
                         "channel_id": "101"
+                    },
+                    {
+                        "channel_name": "Sportdigital FUSSBALL",
+                        "channel_id": "3020"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4118"
                     }
                 ]
             },
@@ -4329,6 +1102,22 @@
                     {
                         "channel_name": "Sportklub 1 Croatia",
                         "channel_id": "101"
+                    },
+                    {
+                        "channel_name": "Fox Sports 2 USA",
+                        "channel_id": "3082"
+                    },
+                    {
+                        "channel_name": "Sportdigital FUSSBALL",
+                        "channel_id": "3020"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4118"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4111"
                     }
                 ]
             },
@@ -4429,6 +1218,18 @@
                     {
                         "channel_name": "Sport 1 Israel",
                         "channel_id": "140"
+                    },
+                    {
+                        "channel_name": "Sky Sports Football UK",
+                        "channel_id": "3005"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4109"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4101"
                     }
                 ]
             },
@@ -4563,6 +1364,10 @@
                     {
                         "channel_name": "Sport 1 Israel",
                         "channel_id": "140"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2002"
                     }
                 ]
             }
@@ -4895,6 +1700,156 @@
                 ]
             }
         ],
+        "Tennis \ud83c\udfbe ATP - Singles: United Cup (Australia)": [
+            {
+                "time": "02:00",
+                "event": "\ud83c\udfbe ATP - Singles: \ud83c\udded\ud83c\uddf7 Dino Prizmic vs \ud83c\uddf0\ud83c\uddff Alexander Shevchenko",
+                "channels": [
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1651"
+                    }
+                ]
+            },
+            {
+                "time": "10:30",
+                "event": "\ud83c\udfbe ATP - Singles: \ud83c\uddf5\ud83c\uddf1 Hubert Hurkacz vs \ud83c\udde8\ud83c\udded J\u00e9r\u00f4me Kym",
+                "channels": [
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1656"
+                    }
+                ]
+            },
+            {
+                "time": "01:00",
+                "event": "\ud83c\udfbe ATP - Singles: \ud83c\uddeb\ud83c\uddf7 Arthur Fils vs \ud83c\uddec\ud83c\udde7 Arthur Fery",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed #JustAsk",
+                        "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "03:30",
+                "event": "\ud83c\udfbe ATP - Singles: \ud83c\uddee\ud83c\uddf9 Flavio Cobolli vs \ud83c\udde9\ud83c\uddf0 Holger Rune",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed #JustAsk",
+                        "channel_id": "00"
+                    }
+                ]
+            }
+        ],
+        "Tennis \ud83c\udfbe WTA - Singles: United Cup (Australia)": [
+            {
+                "time": "03:30",
+                "event": "\ud83c\udfbe WTA - Singles: \ud83c\udded\ud83c\uddf7 Donna Vekic vs \ud83c\uddf0\ud83c\uddff Yulia Putintseva",
+                "channels": [
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1653"
+                    }
+                ]
+            },
+            {
+                "time": "09:00",
+                "event": "\ud83c\udfbe WTA - Singles: \ud83c\uddf5\ud83c\uddf1 Maja Chwalinska vs \ud83c\udde8\ud83c\udded Belinda Bencic",
+                "channels": [
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1654"
+                    }
+                ]
+            },
+            {
+                "time": "23:30",
+                "event": "\ud83c\udfbe WTA - Singles: \ud83c\uddeb\ud83c\uddf7 Diane Parry vs \ud83c\uddec\ud83c\udde7 Emma Raducanu",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed #JustAsk",
+                        "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "02:00",
+                "event": "\ud83c\udfbe WTA - Singles: \ud83c\uddee\ud83c\uddf9 Elisabetta Cocciaretto vs \ud83c\udde9\ud83c\uddf0 Clara Tauson",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed #JustAsk",
+                        "channel_id": "00"
+                    }
+                ]
+            }
+        ],
+        "Tennis \ud83c\udfbe Teams - Mix: United Cup (Australia)": [
+            {
+                "time": "02:00",
+                "event": "\ud83c\udfbe Teams - Mix: \ud83c\udded\ud83c\uddf7 Croatia vs \ud83c\uddf0\ud83c\uddff Kazakhstan",
+                "channels": [
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1507"
+                    },
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1520"
+                    },
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1652"
+                    }
+                ]
+            },
+            {
+                "time": "09:00",
+                "event": "\ud83c\udfbe Teams - Mix: \ud83c\uddf5\ud83c\uddf1 Poland vs \ud83c\udde8\ud83c\udded Switzerland",
+                "channels": [
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1507"
+                    },
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1520"
+                    },
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1655"
+                    }
+                ]
+            },
+            {
+                "time": "23:30",
+                "event": "\ud83c\udfbe Teams - Mix: \ud83c\uddeb\ud83c\uddf7 France vs \ud83c\uddec\ud83c\udde7 Great Britain",
+                "channels": [
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1507"
+                    },
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1520"
+                    }
+                ]
+            },
+            {
+                "time": "02:00",
+                "event": "\ud83c\udfbe Teams - Mix: \ud83c\uddee\ud83c\uddf9 Italy vs \ud83c\udde9\ud83c\uddf0 Denmark",
+                "channels": [
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1507"
+                    },
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1520"
+                    }
+                ]
+            }
+        ],
         "Boxing \ud83e\udd4a": [
             {
                 "time": "21:30",
@@ -4981,6 +1936,10 @@
                     {
                         "channel_name": "ESPN2 Brazil",
                         "channel_id": "82"
+                    },
+                    {
+                        "channel_name": "TNT USA",
+                        "channel_id": "3081"
                     }
                 ]
             },
@@ -5675,6 +2634,10 @@
                         "channel_id": "31"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204"
+                    },
+                    {
                         "channel_name": "JOJ \u0160port SK",
                         "channel_id": "1052"
                     },
@@ -5785,6 +2748,10 @@
                         "channel_id": "8"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1295"
+                    },
+                    {
                         "channel_name": "Sky Sports F1 UK",
                         "channel_id": "60"
                     },
@@ -5831,6 +2798,14 @@
                     {
                         "channel_name": "Arena Sport 5 Serbia",
                         "channel_id": "940"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4101"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2001"
                     }
                 ]
             },
@@ -5923,7 +2898,7 @@
         ],
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
-                "time": "01:04",
+                "time": "12:55",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -5933,7 +2908,7 @@
                 ]
             },
             {
-                "time": "01:04",
+                "time": "12:55",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
